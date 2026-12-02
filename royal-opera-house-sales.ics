@@ -6,8 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:ROH – Ticket Sales
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
+UID:6c8ca1c4720555b6a2b6edd47d0df6a2@roh-opera-calendar
+DTSTAMP:20261202T074020Z
+DTSTART;TZID=Europe/London:20270209T090000
+DTEND;TZID=Europe/London:20270209T100000
+SUMMARY:Ticket sales – Dark Nights
+LOCATION:Royal Opera House\, Covent Garden\, London
+DESCRIPTION:General public booking begins. Confirm terms and availability
+  at official website.
+URL:https://www.rbo.org.uk/production/dark-nights
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sales – Dark Nights
+TRIGGER:-P90D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sales – Dark Nights
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sales – Dark Nights
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sales – Dark Nights
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:db6e28fde9e154c39ae0ced8c3e7d9fc@roh-opera-calendar
-DTSTAMP:20261201T074141Z
+DTSTAMP:20261202T074020Z
 DTSTART;TZID=Europe/London:20270210T090000
 DTEND;TZID=Europe/London:20270210T100000
 SUMMARY:Ticket sales – multiple productions
