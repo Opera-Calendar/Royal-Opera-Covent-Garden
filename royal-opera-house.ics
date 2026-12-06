@@ -7,7 +7,7 @@ X-WR-CALNAME:ROH – Opera Performances
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:9d27d75b599b54a6b07e9c60b12cafd8@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20261207T193000
 DTEND;TZID=Europe/London:20261207T222000
 SUMMARY:Un ballo in maschera (A Masked Ball) - The Royal Opera – Royal 
@@ -19,7 +19,7 @@ URL:https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5159b4ec48544193a3a02daab06708@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20261210T193000
 DTEND;TZID=Europe/London:20261210T222000
 SUMMARY:Un ballo in maschera (A Masked Ball) - The Royal Opera – Royal 
@@ -31,7 +31,7 @@ URL:https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 END:VEVENT
 BEGIN:VEVENT
 UID:ce8abc8b240f52ca9f0b397eb013ee2f@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20261212T193000
 DTEND;TZID=Europe/London:20261212T222000
 SUMMARY:Un ballo in maschera (A Masked Ball) - The Royal Opera – Royal 
@@ -43,7 +43,7 @@ URL:https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 END:VEVENT
 BEGIN:VEVENT
 UID:c51daeabcc6f56ca8b78d0aff19cda01@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T222000
 SUMMARY:Un ballo in maschera (A Masked Ball) - The Royal Opera – Royal 
@@ -55,7 +55,7 @@ URL:https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 END:VEVENT
 BEGIN:VEVENT
 UID:7142a28382af55889ed453af8812d427@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20261218T193000
 DTEND;TZID=Europe/London:20261218T222000
 SUMMARY:Un ballo in maschera (A Masked Ball) - The Royal Opera – Royal 
@@ -67,7 +67,7 @@ URL:https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 END:VEVENT
 BEGIN:VEVENT
 UID:74331091d6d15a7a87cb3460cae3830e@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270113T200000
 DTEND;TZID=Europe/London:20270113T230000
 SUMMARY:Dark Nights – Royal Opera House
@@ -78,7 +78,7 @@ URL:https://www.rbo.org.uk/production/dark-nights
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce9bf96a36758d2b5b36edab579e83f@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270115T130000
 DTEND;TZID=Europe/London:20270115T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -89,7 +89,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:23a1160931d85e8090360b685adc7d2d@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270121T160000
 DTEND;TZID=Europe/London:20270121T221000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -100,7 +100,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:a99702e7a64a5ef684e94137c52cfc81@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270122T130000
 DTEND;TZID=Europe/London:20270122T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -111,7 +111,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:0189bde4a2f05a74b8ab48a29a19b282@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270123T194500
 DTEND;TZID=Europe/London:20270123T224500
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -122,7 +122,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:3fae644b0e2351608fa0a3d19896886e@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270124T140000
 DTEND;TZID=Europe/London:20270124T170000
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -133,7 +133,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:b29e74eefefd5b038c33e5fb4d9d0f97@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270124T143000
 DTEND;TZID=Europe/London:20270124T204000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -144,7 +144,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:74376dfb80245cccb2ec3a265eea72e5@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270125T194500
 DTEND;TZID=Europe/London:20270125T224500
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -155,7 +155,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:7f0dde47ee185f6a8d10c4f40d1a6154@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270127T160000
 DTEND;TZID=Europe/London:20270127T221000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -166,7 +166,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:0ef2fd36d51750e38055473627103a87@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270127T194500
 DTEND;TZID=Europe/London:20270127T224500
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -177,7 +177,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:f6c213eb84ec5d139cc0e171c4f4b6ef@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270128T194500
 DTEND;TZID=Europe/London:20270128T224500
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -188,7 +188,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:8117157b58df53f2b2a29ddca651fe80@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270129T194500
 DTEND;TZID=Europe/London:20270129T224500
 SUMMARY:Good Sometimes Queen – Royal Opera House
@@ -199,7 +199,7 @@ URL:https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince
 END:VEVENT
 BEGIN:VEVENT
 UID:7853c28a271759dbb73407ddc76d316c@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270130T160000
 DTEND;TZID=Europe/London:20270130T221000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -210,7 +210,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:ac2e3135dcbc51f38737e91eb5cd203f@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270203T160000
 DTEND;TZID=Europe/London:20270203T221000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -221,7 +221,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:4e5a662b330e5d82912607b247c0a59e@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270207T143000
 DTEND;TZID=Europe/London:20270207T204000
 SUMMARY:Götterdämmerung – Royal Opera House
@@ -232,7 +232,7 @@ URL:https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:f400c1e2576951ba8b60514e2ec4ea66@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270210T183000
 DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -243,7 +243,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:67606786b9d05ac9a49fd15cd7bd3bb9@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270212T130000
 DTEND;TZID=Europe/London:20270212T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -254,7 +254,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:f2f1aca9815856308dddd1cc195c7b6c@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270212T190000
 DTEND;TZID=Europe/London:20270212T220000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -265,7 +265,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:f72afc5e93c35fe697496f851a4de990@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270216T190000
 DTEND;TZID=Europe/London:20270216T220000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -276,7 +276,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:083e674666c35c7ea68940025471e4d0@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270218T190000
 DTEND;TZID=Europe/London:20270218T220000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -287,7 +287,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:de4ca19555f15a59bc16cc627d6b9e6a@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270223T190000
 DTEND;TZID=Europe/London:20270223T220000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -298,7 +298,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:8215b689294657b39e69459dd85ece2c@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270225T190000
 DTEND;TZID=Europe/London:20270225T220000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -309,7 +309,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:a68575d364135d6faa9bc8c4ef7dc856@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270228T140000
 DTEND;TZID=Europe/London:20270228T170000
 SUMMARY:Così fan tutte – Royal Opera House
@@ -320,7 +320,7 @@ URL:https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:38b10cd8509d58f79f49f37b804b47a2@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270305T183000
 DTEND;TZID=Europe/London:20270305T221000
 SUMMARY:Il Trittico – Royal Opera House
@@ -331,7 +331,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:c25e2d0f118453c989085dbd496cf619@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270307T150000
 DTEND;TZID=Europe/London:20270307T184000
 SUMMARY:Il Trittico – Royal Opera House
@@ -342,7 +342,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:629f2e1be9f5561e9bc90efebcabbac6@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270309T183000
 DTEND;TZID=Europe/London:20270309T221000
 SUMMARY:Il Trittico – Royal Opera House
@@ -353,7 +353,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:097a589a8a3a5e22888cb5b20268f1b9@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270312T130000
 DTEND;TZID=Europe/London:20270312T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -364,7 +364,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:a3d4f90b76d05ce08f1f8d1832356fc5@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270312T183000
 DTEND;TZID=Europe/London:20270312T221000
 SUMMARY:Il Trittico – Royal Opera House
@@ -375,7 +375,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:f544bc622a9756f7bac9003ee0a7ee41@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270315T183000
 DTEND;TZID=Europe/London:20270315T221000
 SUMMARY:Il Trittico – Royal Opera House
@@ -386,7 +386,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:3e51a2439bf357a7ad70c9a9d3afae01@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270317T200000
 DTEND;TZID=Europe/London:20270317T230000
 SUMMARY:Dark Nights – Royal Opera House
@@ -397,7 +397,7 @@ URL:https://www.rbo.org.uk/production/dark-nights
 END:VEVENT
 BEGIN:VEVENT
 UID:4385f4a577185ef9ab710015a0848031@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270318T183000
 DTEND;TZID=Europe/London:20270318T221000
 SUMMARY:Il Trittico – Royal Opera House
@@ -408,7 +408,7 @@ URL:https://www.rbo.org.uk/production/il-trittico-richard-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:c33b4122e8f150efbd53971d3af36a48@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270319T130000
 DTEND;TZID=Europe/London:20270319T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -419,7 +419,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:5e500f0373835cd3a786502574943399@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270412T190000
 DTEND;TZID=Europe/London:20270412T220000
 SUMMARY:Tosca – Royal Opera House
@@ -430,7 +430,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:e5ea7fbef81f50ed904015079d864317@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270414T191500
 DTEND;TZID=Europe/London:20270414T221500
 SUMMARY:Tosca – Royal Opera House
@@ -441,7 +441,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:3ed4bbfa86ab5f1ca24e7f252093b4c3@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270416T130000
 DTEND;TZID=Europe/London:20270416T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -452,7 +452,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:93334c28fa255870a4856c8448002334@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270417T191500
 DTEND;TZID=Europe/London:20270417T221500
 SUMMARY:Tosca – Royal Opera House
@@ -463,7 +463,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:3a39cb393c42536d8d6d05b5bbcb5f60@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270420T191500
 DTEND;TZID=Europe/London:20270420T221500
 SUMMARY:Tosca – Royal Opera House
@@ -474,7 +474,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:80dd547c261959a992dc69d9728d8532@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270424T191500
 DTEND;TZID=Europe/London:20270424T221500
 SUMMARY:Tosca – Royal Opera House
@@ -485,7 +485,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:6d0fcf645cf550758275c491dc4cc9bd@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270428T191500
 DTEND;TZID=Europe/London:20270428T221500
 SUMMARY:Tosca – Royal Opera House
@@ -496,7 +496,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:dba4f97730b155cfadb00cf5c045cb3a@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270430T130000
 DTEND;TZID=Europe/London:20270430T160000
 SUMMARY:Live at Lunch – Royal Opera House
@@ -507,7 +507,7 @@ URL:https://www.rbo.org.uk/production/live-at-lunch
 END:VEVENT
 BEGIN:VEVENT
 UID:807d7720450854bb831ddb6f06fb4176@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270430T191500
 DTEND;TZID=Europe/London:20270430T221500
 SUMMARY:Tosca – Royal Opera House
@@ -518,7 +518,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:3e4b65e2d1cf5b7ab8fc120a12de22d0@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270502T150000
 DTEND;TZID=Europe/London:20270502T180000
 SUMMARY:Tosca – Royal Opera House
@@ -529,7 +529,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:552fd5c70b5d50a1b12d5905d13ef500@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270505T191500
 DTEND;TZID=Europe/London:20270505T221500
 SUMMARY:Tosca – Royal Opera House
@@ -540,7 +540,7 @@ URL:https://www.rbo.org.uk/production/tosca-oliver-mears
 END:VEVENT
 BEGIN:VEVENT
 UID:cd6fa7883e99533c84a216c27a66723a@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270512T200000
 DTEND;TZID=Europe/London:20270512T230000
 SUMMARY:Dark Nights – Royal Opera House
@@ -551,7 +551,7 @@ URL:https://www.rbo.org.uk/production/dark-nights
 END:VEVENT
 BEGIN:VEVENT
 UID:e2f8f7d6e2fb5562aac435ed8ae5ea10@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270519T190000
 DTEND;TZID=Europe/London:20270519T221500
 SUMMARY:Aida – Royal Opera House
@@ -562,7 +562,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9d9e4adcc35b6199cc6fe2f24d227e@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270523T150000
 DTEND;TZID=Europe/London:20270523T181500
 SUMMARY:Aida – Royal Opera House
@@ -573,7 +573,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:4dcc1b82c0a5518da8b20e838372efc2@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270526T191500
 DTEND;TZID=Europe/London:20270526T223000
 SUMMARY:Aida – Royal Opera House
@@ -584,7 +584,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:884f685449cf54caaf2ca1afabc4f63f@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270529T130000
 DTEND;TZID=Europe/London:20270529T161500
 SUMMARY:Aida – Royal Opera House
@@ -595,7 +595,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:2cced30d32c8519ab9a764ae9ce85a60@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270601T191500
 DTEND;TZID=Europe/London:20270601T223000
 SUMMARY:Aida – Royal Opera House
@@ -606,7 +606,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:d441cab974365cec87753ca829ae29fc@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270604T191500
 DTEND;TZID=Europe/London:20270604T223000
 SUMMARY:Aida – Royal Opera House
@@ -617,7 +617,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:8fce889d803f5b778f5e88c07355077a@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270607T191500
 DTEND;TZID=Europe/London:20270607T223000
 SUMMARY:Aida – Royal Opera House
@@ -628,7 +628,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:e64489fcc7f7572885b9918bf8c47183@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270609T191500
 DTEND;TZID=Europe/London:20270609T223000
 SUMMARY:Aida – Royal Opera House
@@ -639,7 +639,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:4597820396ab57ff9047fd781b01a448@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270612T191500
 DTEND;TZID=Europe/London:20270612T223000
 SUMMARY:Aida – Royal Opera House
@@ -650,7 +650,7 @@ URL:https://www.rbo.org.uk/production/aida-robert-carsen
 END:VEVENT
 BEGIN:VEVENT
 UID:04b8a3324f3d5d90aaf23ed860913ad2@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270618T183000
 DTEND;TZID=Europe/London:20270618T220000
 SUMMARY:Hercules – Royal Opera House
@@ -661,7 +661,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:07f1a9cda46a5148b36bb419efd269a2@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270621T184500
 DTEND;TZID=Europe/London:20270621T221500
 SUMMARY:Hercules – Royal Opera House
@@ -672,7 +672,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:7cb50b94db44518da5231014328337a0@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270625T184500
 DTEND;TZID=Europe/London:20270625T221500
 SUMMARY:Hercules – Royal Opera House
@@ -683,7 +683,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:7b7d3d60c1665440ab56c1f72dfed980@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270629T184500
 DTEND;TZID=Europe/London:20270629T221500
 SUMMARY:Hercules – Royal Opera House
@@ -694,7 +694,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:d45ac9457f9c5a1e800547f6caecf5fc@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270701T184500
 DTEND;TZID=Europe/London:20270701T221500
 SUMMARY:Hercules – Royal Opera House
@@ -705,7 +705,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:7261d6db7e775a81af6b0cddc2ab4787@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270707T184500
 DTEND;TZID=Europe/London:20270707T221500
 SUMMARY:Hercules – Royal Opera House
@@ -716,7 +716,7 @@ URL:https://www.rbo.org.uk/production/hercules-barrie-kosky
 END:VEVENT
 BEGIN:VEVENT
 UID:677421ec18715e12bcefe92577618a13@roh-opera-calendar
-DTSTAMP:20261205T143140Z
+DTSTAMP:20261206T143251Z
 DTSTART;TZID=Europe/London:20270709T184500
 DTEND;TZID=Europe/London:20270709T221500
 SUMMARY:Hercules – Royal Opera House
